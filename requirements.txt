@@ -1,0 +1,11 @@
+ipykernel
+pandas
+numpy
+matplotlib
+scikit-learn
+streamlit
+seaborn
+statistics
+pillow
+google-cloud-bigquery
+db-dtypes
